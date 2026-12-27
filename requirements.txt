@@ -1,0 +1,4 @@
+transformers>=4.56.0
+torch
+# Needed for device_map="auto"
+accelerate
