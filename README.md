@@ -6,6 +6,8 @@ command-line-assistant for rockylinux 10.3
 ```bash
 git clone https://github.com/hemanth22/command-line-assistant.git
 sudo dnf install python3.14
+sudo alternatives --install /usr/bin/python python /usr/bin/python3.14 1
+sudo alternatives --set python /usr/bin/python3.14
 python -m ensurepip
 python -m pip install -r requirement.txt --user
 sudo install -m 755 c.py /usr/local/bin/cla
